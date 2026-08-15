@@ -42,14 +42,35 @@ This policy explains what the app collects and how it is used.</p>
 <h2>What the app does NOT do</h2>
 <ul>
   <li>No advertising, and no advertising identifiers.</li>
-  <li>No sale or sharing of personal data with third parties.</li>
+  <li>No sale of personal data, ever. The only disclosure to a third party is the
+      AI processing described below, and only for users who have agreed to it.</li>
   <li>No third-party analytics or tracking SDKs.</li>
   <li>No background location tracking.</li>
 </ul>
 
+<h2>AI features and the data they send</h2>
+<p>Two optional features send data to an AI provider outside the Firm. Both are off until
+you agree, each is agreed to separately, and either can be switched off at any time in
+<em>Settings</em>. If you do not agree, the feature does not run and nothing is sent.</p>
+<ul>
+  <li><strong>Batic AI (assistant chat)</strong> — the question you type and the earlier messages
+      in that conversation are sent to the Firm's server, which forwards them to
+      <strong>OpenAI</strong> to generate a reply. If your question contains client names or matter
+      details, those are included in what is sent.</li>
+  <li><strong>Voice time logging</strong> — the audio recording of your voice, together with the list
+      of the Firm's client names used to match the name you speak, is sent to the Firm's
+      server, which forwards it to <strong>Google (Gemini)</strong> for transcription. The recording is
+      not retained after it has been transcribed.</li>
+</ul>
+<p>This data is used only to produce the reply or the time entry you asked for. It is not used
+to train any AI model, is not used for advertising or profiling, and is not disclosed to anyone
+else. Both providers are bound by their enterprise data-processing terms to protect the data to
+a standard equal to that described in this policy, and not to use it for their own purposes.</p>
+
 <h2>Service providers</h2>
 <p>Notifications are delivered through <strong>Google Firebase Cloud Messaging</strong>. Map tiles
-on check-in screens are loaded from <strong>OpenStreetMap</strong>. All work data is stored on the
+on check-in screens are loaded from <strong>OpenStreetMap</strong>. The AI features described above
+use <strong>OpenAI</strong> and <strong>Google (Gemini)</strong>. All work data is stored on the
 Firm's own server.</p>
 
 <h2>Data retention &amp; deletion</h2>
@@ -92,10 +113,33 @@ the app removes all locally stored data, including remembered credentials.</p>
 <h2>ما لا يفعله التطبيق</h2>
 <ul>
   <li>لا إعلانات ولا معرّفات إعلانية.</li>
-  <li>لا بيع أو مشاركة للبيانات الشخصية مع أطراف ثالثة.</li>
+  <li>لا بيع للبيانات الشخصية إطلاقًا. والإفصاح الوحيد لطرف ثالث هو معالجة الذكاء
+      الاصطناعي الموضّحة أدناه، ولمن وافق عليها فقط.</li>
   <li>لا أدوات تحليلات أو تتبّع خارجية.</li>
   <li>لا تتبّع للموقع في الخلفية.</li>
 </ul>
+
+<h2>ميزات الذكاء الاصطناعي والبيانات التي تُرسَل</h2>
+<p>ميزتان اختياريتان ترسلان بيانات إلى مزوّد ذكاء اصطناعي خارج الشركة. كلتاهما معطّلة حتى
+توافق عليها، ولكل واحدة موافقة مستقلة، ويمكن إيقاف أيٍّ منهما في أي وقت من
+<em>الإعدادات</em>. وإن لم توافق فلن تعمل الميزة ولن يُرسَل شيء.</p>
+<ul>
+  <li><strong>مساعد باتك</strong> — يُرسَل السؤال الذي تكتبه ورسائلك السابقة في المحادثة نفسها إلى
+      خادم الشركة، الذي يمررها إلى <strong>OpenAI</strong> لتوليد الإجابة. وإن تضمّن سؤالك أسماء
+      عملاء أو تفاصيل قضايا فستُرسَل ضمنه.</li>
+  <li><strong>تسجيل الوقت بالصوت</strong> — يُرسَل التسجيل الصوتي لصوتك مع قائمة بأسماء عملاء
+      الشركة المستخدمة لمطابقة الاسم المنطوق، إلى خادم الشركة الذي يمررها إلى
+      <strong>Google (Gemini)</strong> لتحويلها إلى نص. ولا يُحتفظ بالتسجيل بعد تحويله.</li>
+</ul>
+<p>تُستخدم هذه البيانات فقط لإنتاج الإجابة أو إدخال الوقت الذي طلبته. ولا تُستخدم لتدريب أي
+نموذج ذكاء اصطناعي، ولا للإعلانات أو التصنيف، ولا يُفصَح عنها لأي جهة أخرى. والمزوّدان
+ملتزمان بشروط معالجة البيانات المؤسسية بحماية هذه البيانات بمستوى مكافئ لما تصفه هذه
+السياسة، وبعدم استخدامها لأغراضهما الخاصة.</p>
+
+<h2>مزوّدو الخدمة</h2>
+<p>تُسلَّم الإشعارات عبر <strong>Google Firebase Cloud Messaging</strong>، وتُحمَّل خرائط شاشات
+الحضور من <strong>OpenStreetMap</strong>، وتستخدم ميزات الذكاء الاصطناعي أعلاه
+<strong>OpenAI</strong> و<strong>Google (Gemini)</strong>. وتُخزَّن جميع بيانات العمل على خادم الشركة.</p>
 
 <h2>الاحتفاظ بالبيانات وحذفها</h2>
 <p>تُحفظ سجلات العمل وفق سياسات الشركة والأنظمة المعمول بها. تُنشأ الحسابات من قبل الشركة؛
